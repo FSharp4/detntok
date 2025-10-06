@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "detntok"
+version = "0.0.1"
+authors = [
+  { name="Jacob Peterson", email="jacob@detentok.com" },
+]
+description = "Deterministic tokenizer for large language models."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "tiktoken==0.11.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/jakerpeterson/detntok"
+"Bug Tracker" = "https://github.com/jakerpeterson/detntok/issues"
