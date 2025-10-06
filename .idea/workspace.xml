@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7d67118b-c8c6-4a4e-a330-73ce68356676" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/detntok.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/detntok/main.py" afterDir="false" />
-    </list>
+    <list default="true" id="7d67118b-c8c6-4a4e-a330-73ce68356676" name="Changes" comment="Initial commit (AI-generated).&#10;&#10;Gemini prompt: &quot;Create a commandline script that accepts a path to a textfile filename and determines how many LLM tokens that file consists of. The script should be capable of determining this locally.&quot;" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,6 +20,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "FSharp4"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/FSharp4/detntok.git",
+    "accountId": "2264d01a-4f1c-4f19-8e9b-72fe0a3b5e37"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 2
 }]]></component>
@@ -66,11 +70,24 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1759772592666</updated>
-      <workItem from="1759772593687" duration="442000" />
+      <workItem from="1759772593687" duration="922000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial commit (AI-generated).&#10;&#10;Gemini prompt: &quot;Create a commandline script that accepts a path to a textfile filename and determines how many LLM tokens that file consists of. The script should be capable of determining this locally.&quot;">
+      <option name="closed" value="true" />
+      <created>1759773369215</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759773369215</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit (AI-generated).&#10;&#10;Gemini prompt: &quot;Create a commandline script that accepts a path to a textfile filename and determines how many LLM tokens that file consists of. The script should be capable of determining this locally.&quot;" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial commit (AI-generated).&#10;&#10;Gemini prompt: &quot;Create a commandline script that accepts a path to a textfile filename and determines how many LLM tokens that file consists of. The script should be capable of determining this locally.&quot;" />
   </component>
 </project>
